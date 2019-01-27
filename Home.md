@@ -1,3 +1,3 @@
 Welcome to the oneko wiki!
 
-[overview of animation]
+[[overview of animation|animation]]
