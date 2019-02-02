@@ -12,9 +12,9 @@ Lines that start with # are comments. The settings are listed below, along with 
 (If you edit the internal file, please update this wiki!)
 
 ## Text
-* Message to print when the settings are loaded
+* Message to print when the settings are loaded. This is commented out in the default file.
 <br>hello=Hello, world!
-* Window title
+* Window title (Default is the kanji "neko", &#x732b;)
 <br>windowTitle=\u732b
 
 ## Distances
